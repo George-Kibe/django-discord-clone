@@ -95,7 +95,7 @@ services:
       retries: 10
 
   redis:
-    image: redis:8.10
+    image: redis:8.12
     restart: unless-stopped
     command: ["redis-server", "--appendonly", "yes", "--maxmemory-policy", "noeviction"]
     volumes:
